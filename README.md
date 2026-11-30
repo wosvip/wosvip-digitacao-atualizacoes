@@ -18,6 +18,8 @@ Requisitos: Windows 10 ou 11 (64 bits).
 
 Se o Windows mostrar "O Windows protegeu o computador", clique em "Mais informações" e depois em "Executar assim mesmo".
 
+Se aparecer **"O controle inteligente de aplicativos bloqueou um aplicativo"** (Windows 11), não há o botão "Executar assim mesmo". Rode o Windows Update e depois abra Segurança do Windows > Controle de aplicativos e navegador > Configurações do Controle Inteligente de Aplicativos, marque **Desativado** e abra o instalador de novo. Nas versões atualizadas do Windows 11 dá para religar o controle depois; em versões mais antigas, depois de desligado, ele só volta restaurando o Windows.
+
 ## Ativação
 
 Depois do teste, ative pelo próprio programa: pague R$ 35,00 pelo Pix (QR Code na tela de ativação), envie pelo WhatsApp o código do computador, seu nome, e-mail, CPF ou telefone e o comprovante, e digite a chave recebida.
