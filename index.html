@@ -89,6 +89,8 @@ section { padding: 84px 0; }
 .passo::before { counter-increment: p; content: counter(p); width: 38px; height: 38px; border-radius: 11px; background: var(--cob); color: #fff; font-weight: 800; display: grid; place-items: center; margin-bottom: 14px; }
 .passo h3 { margin-bottom: 6px; font-size: 18px; }
 .passo p { color: var(--suave); font-size: 15px; }
+.seguro { margin-top: 14px; background: color-mix(in srgb, var(--ok) 12%, var(--painel)); border: 1px solid color-mix(in srgb, var(--ok) 40%, transparent); border-radius: 14px; padding: 16px 20px; font-size: 15px; }
+.seguro b:first-child { color: var(--ok); }
 .aviso { margin-top: 22px; background: var(--aviso); color: var(--aviso-ink); border-radius: 14px; padding: 16px 20px; font-size: 15px; }
 
 /* ativação */
@@ -261,6 +263,7 @@ footer .cx { display: flex; justify-content: space-between; gap: 16px; flex-wrap
       <div class="passo"><h3>Comece a treinar</h3><p>Você tem 3 dias grátis com tudo liberado, contados a partir da primeira vez que abrir.</p></div>
     </div>
     <div class="aviso"><b>Apareceu "O Windows protegeu o computador"?</b> É normal em programas novos. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Se o navegador avisar que o arquivo "não é baixado com frequência", clique em <b>⋯ › Manter</b>.</div>
+    <div class="seguro"><b>✔ Livre de vírus, verificado em 65 antivírus.</b> O instalador da versão 1.0.1 foi analisado no VirusTotal por 65 antivírus, entre eles Avast, AVG, Norton (Symantec), Kaspersky, Microsoft Defender, McAfee, ESET, Bitdefender e Malwarebytes, e <b>nenhum encontrou ameaça</b>. <a href="https://www.virustotal.com/gui/file/889e7baa526d2802e28e707de225a14d5517d42db4474633fb4d68f69eb485e1" target="_blank" rel="noopener">Ver o relatório completo</a>. O aviso azul do Windows aparece só porque o programa ainda não tem assinatura digital paga. Baixe sempre por este site.</div>
   </div>
 </section>
 
