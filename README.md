@@ -20,13 +20,15 @@ Se o Windows mostrar "O Windows protegeu o computador", clique em "Mais informa�
 
 Depois do teste, ative pelo próprio programa: pague R$ 35,00 pelo Pix (QR Code na tela de ativação), envie pelo WhatsApp o código do computador, seu nome, e-mail, CPF ou telefone e o comprovante, e digite a chave recebida.
 
+Depois da ativação, a WOSVIP envia pelo WhatsApp um **card de ativação** (imagem PNG) com o nome, e-mail, CPF ou telefone que você informou, o código do seu computador e o registro do pagamento Pix. **Salve esse card na nuvem ou no seu e-mail**: ele é o seu comprovante para receber uma chave nova se trocar de computador, formatar ou perder os dados.
+
 ## Perguntas frequentes
 
 **Reinstalei o programa no mesmo computador. Perco a ativação?**  
 Não. A ativação continua valendo nesse computador.
 
 **Formatei ou troquei de computador. E agora?**  
-O código do computador muda e a chave antiga deixa de valer. Instale de novo pelo link de Releases e, na tela de ativação, clique em Enviar pelo WhatsApp (ou mande um e-mail), informando o novo código e o mesmo nome, e-mail, CPF ou telefone usado na compra. Você recebe uma nova chave, sem pagar de novo.
+O código do computador muda e a chave antiga deixa de valer. Instale de novo pelo link de Releases e envie por e-mail para wellington_wos@outlook.com o **card de ativação** que você recebeu no WhatsApp, junto com o novo código do computador (ele aparece na tela de ativação do programa). Com o card, a WOSVIP confirma a sua compra e envia uma chave nova, sem pagar de novo.
 
 **Como funciona o backup dos alunos e do progresso?**  
 Depende de o OneDrive estar ligado no seu Windows.
