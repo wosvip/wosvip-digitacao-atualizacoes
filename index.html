@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WOSVIP® Digitação — Curso de digitação para Windows</title>
+<meta name="description" content="Aprenda a digitar sem olhar para o teclado: 26 lições, teclado ABNT2, narração, boletim e teste grátis de 3 dias. Para Windows 10 e 11.">
+<meta property="og:title" content="WOSVIP® Digitação — Curso de digitação para Windows">
+<meta property="og:description" content="26 lições, teclado ABNT2, narração e boletim. Teste grátis por 3 dias.">
+<meta property="og:image" content="painel.webp">
+<link rel="icon" type="image/png" href="icone.png">
+<style>
+:root {
+  --bg: #efede8; --painel: #ffffff; --ink: #15161a; --suave: #5d6068; --linha: #dcd9d2;
+  --cob: #2f45ff; --cob-esc: #1d2bb8; --cob-claro: #e4e7ff; --ok: #138a52; --aviso: #fff3cd; --aviso-ink: #6b4f00;
+  --sombra: 0 1px 0 rgba(0,0,0,.04), 0 10px 30px rgba(20,22,40,.08);
+  --logo-texto: var(--ink);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #141519; --painel: #1d1f25; --ink: #f1f0ec; --suave: #a3a6ae; --linha: #30333b;
+    --cob: #6f7dff; --cob-esc: #4a57e8; --cob-claro: #252a52; --ok: #3fcf8a; --aviso: #3a3120; --aviso-ink: #f3d98b;
+    --sombra: 0 1px 0 rgba(0,0,0,.3), 0 10px 30px rgba(0,0,0,.35); }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 "Segoe UI", Inter, system-ui, -apple-system, sans-serif; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--cob); }
+.cx { width: min(1120px, 100% - 40px); margin: 0 auto; }
+h1, h2, h3 { line-height: 1.15; margin: 0; letter-spacing: -.01em; }
+h2 { font-size: clamp(28px, 3.4vw, 40px); }
+h3 { font-size: 20px; }
+p { margin: 0; }
+.sub { color: var(--suave); font-size: 18px; max-width: 680px; }
+section { padding: 84px 0; }
+.rotulo { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--cob); margin-bottom: 10px; }
+
+/* topo */
+.topo { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--painel) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--linha); }
+.topo .cx { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 68px; }
+.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+.marca svg { height: 30px; width: auto; }
+.marca span { color: var(--suave); font-size: 16px; }
+.menu { display: flex; gap: 22px; }
+.menu a { color: var(--suave); text-decoration: none; font-weight: 600; font-size: 15px; }
+.menu a:hover { color: var(--ink); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 0; border-radius: 12px; padding: 14px 24px; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; transition: background .15s, transform .05s; }
+.btn:active { transform: translateY(1px); }
+.btn-pri { background: var(--cob); color: #fff; }
+.btn-pri:hover { background: var(--cob-esc); }
+.btn-sec { background: transparent; color: var(--ink); border: 1px solid var(--linha); }
+.btn-sec:hover { background: var(--painel); }
+.btn-zap { background: #25d366; color: #fff; }
+.btn-zap:hover { background: #1ebe5a; }
+.btn-peq { padding: 9px 16px; font-size: 15px; }
+
+/* abertura */
+.hero { padding: 72px 0 40px; overflow: hidden; }
+.hero .cx { display: grid; grid-template-columns: 1fr 1.15fr; gap: 56px; align-items: center; }
+.hero h1 { font-size: clamp(38px, 5vw, 60px); }
+.hero h1 em { font-style: normal; color: var(--cob); }
+.hero .sub { margin: 20px 0 30px; }
+.acoes { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.info-baixar { margin-top: 14px; color: var(--suave); font-size: 14px; }
+.janela { background: var(--painel); border-radius: 14px; box-shadow: 0 30px 80px rgba(20,22,60,.22); border: 1px solid var(--linha); overflow: hidden; }
+.janela .barra { height: 30px; display: flex; align-items: center; gap: 7px; padding: 0 12px; border-bottom: 1px solid var(--linha); }
+.janela .barra i { width: 10px; height: 10px; border-radius: 50%; background: var(--linha); }
+.hero .janela { transform: perspective(1400px) rotateY(-6deg) rotateX(2deg); }
+
+/* números */
+.numeros { padding: 0 0 20px; }
+.numeros .cx { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.num { background: var(--painel); border-radius: 16px; padding: 20px 22px; box-shadow: var(--sombra); }
+.num b { display: block; font-size: 30px; line-height: 1.1; }
+.num span { color: var(--suave); font-size: 15px; }
+
+/* recursos */
+.recurso { display: grid; grid-template-columns: 1fr 1.2fr; gap: 56px; align-items: center; margin-top: 64px; }
+.recurso:nth-of-type(even) .rec-img { order: -1; }
+.recurso ul { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.recurso li { padding-left: 30px; position: relative; color: var(--suave); }
+.recurso li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 6px; background: var(--cob-claro); color: var(--cob); font-weight: 800; font-size: 13px; display: grid; place-items: center; margin-top: 3px; }
+.recurso h3 { font-size: 28px; margin-bottom: 10px; }
+
+/* passos */
+.fundo { background: var(--painel); border-top: 1px solid var(--linha); border-bottom: 1px solid var(--linha); }
+.passos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 40px; counter-reset: p; }
+.passo { background: var(--bg); border-radius: 16px; padding: 24px; position: relative; }
+.passo::before { counter-increment: p; content: counter(p); width: 38px; height: 38px; border-radius: 11px; background: var(--cob); color: #fff; font-weight: 800; display: grid; place-items: center; margin-bottom: 14px; }
+.passo h3 { margin-bottom: 6px; font-size: 18px; }
+.passo p { color: var(--suave); font-size: 15px; }
+.aviso { margin-top: 22px; background: var(--aviso); color: var(--aviso-ink); border-radius: 14px; padding: 16px 20px; font-size: 15px; }
+
+/* ativação */
+.ativ { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: start; margin-top: 40px; }
+.preco { background: var(--painel); border-radius: 20px; padding: 30px; box-shadow: var(--sombra); border: 2px solid var(--cob); }
+.preco .valor { font-size: 52px; font-weight: 800; line-height: 1; margin: 8px 0 4px; }
+.preco .valor small { font-size: 20px; font-weight: 600; color: var(--suave); }
+.preco ul { padding: 0; margin: 18px 0 22px; list-style: none; display: grid; gap: 8px; color: var(--suave); }
+.preco li::before { content: "✓  "; color: var(--ok); font-weight: 800; }
+.linha-tempo { display: grid; gap: 14px; }
+.etapa { display: grid; grid-template-columns: 46px 1fr; gap: 16px; background: var(--painel); border-radius: 16px; padding: 18px 20px; box-shadow: var(--sombra); }
+.etapa .ic { width: 46px; height: 46px; border-radius: 12px; background: var(--cob-claro); display: grid; place-items: center; font-size: 22px; }
+.etapa p { color: var(--suave); font-size: 15px; }
+.etapa h3 { font-size: 18px; margin-bottom: 2px; }
+.img-licenca { margin-top: 22px; border-radius: 16px; box-shadow: var(--sombra); max-width: 420px; }
+
+/* backup */
+.cards2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 36px; }
+.card { background: var(--painel); border-radius: 18px; padding: 26px; box-shadow: var(--sombra); }
+.card .ic { font-size: 30px; margin-bottom: 10px; }
+.card h3 { margin-bottom: 8px; }
+.card p { color: var(--suave); font-size: 16px; }
+
+/* perguntas */
+.faq { margin-top: 32px; display: grid; gap: 10px; max-width: 860px; }
+details { background: var(--painel); border-radius: 14px; border: 1px solid var(--linha); }
+summary { cursor: pointer; list-style: none; padding: 18px 22px; font-weight: 700; display: flex; justify-content: space-between; gap: 16px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; color: var(--cob); font-size: 22px; line-height: 1; }
+details[open] summary::after { content: "–"; }
+details > div { padding: 0 22px 20px; color: var(--suave); }
+details > div p + p { margin-top: 8px; }
+
+/* contato */
+.contato { text-align: center; }
+.contato .sub { margin: 14px auto 28px; }
+.contato .acoes { justify-content: center; }
+footer { display: block; padding: 34px 0; border-top: 1px solid var(--linha); color: var(--suave); font-size: 14px; }
+footer .cx { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+:focus-visible { outline: 3px solid var(--cob); outline-offset: 2px; border-radius: 6px; }
+@media (max-width: 900px) {
+  .menu { display: none; }
+  .hero .cx, .recurso, .ativ, .cards2 { grid-template-columns: 1fr; gap: 32px; }
+  .hero .janela { transform: none; }
+  .recurso:nth-of-type(even) .rec-img { order: 0; }
+  .numeros .cx, .passos { grid-template-columns: 1fr 1fr; }
+  section { padding: 60px 0; }
+  .num b { font-size: 22px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="cx">
+    <a class="marca" href="#" aria-label="WOSVIP Digitação"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 931 206" role="img" focusable="false" aria-label="WOSVIP®"><g transform="translate(0 0) scale(1.0)">
+  <rect x="0" y="16" width="200" height="190" rx="44" fill="var(--logo-base, #1a27a3)"/>
+  <rect x="0" y="0" width="200" height="190" rx="44" fill="var(--logo-tecla, #2f45ff)"/>
+  <rect x="16" y="12" width="168" height="158" rx="34" fill="var(--logo-brilho, #ffffff)" opacity="0.12"/>
+  <path d="M48 58 L74 136 L100 84 L126 136 L152 58" fill="none" stroke="var(--logo-w, #ffffff)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="82" y="156" width="36" height="8" rx="4" fill="var(--logo-w, #ffffff)" opacity="0.7"/>
+</g><path d="M269.443359375 151.3232421875H298.6669921875L312.5830078125 96.171875C313.7548828125 91.5576171875 314.853515625 86.2109375 316.171875 79.8388671875C317.490234375 86.2109375 318.5888671875 91.5576171875 319.7607421875 96.171875L333.75 151.3232421875H362.900390625L392.05078125 42.1923828125H363.6328125L352.79296875 90.6787109375C350.7421875 100.2734375 348.837890625 109.794921875 347.080078125 119.3896484375C345.17578125 109.794921875 343.125 100.2734375 340.927734375 90.6787109375L329.2822265625 42.1923828125H303.134765625L291.4892578125 90.6787109375C289.21875 100.3466796875 287.16796875 109.94140625 285.263671875 119.5361328125C283.505859375 109.94140625 281.6015625 100.3466796875 279.55078125 90.6787109375L268.7109375 42.1923828125H240.3662109375ZM445.447265625 153.0810546875C474.890625 153.0810546875 497.595703125 132.353515625 497.595703125 96.8310546875C497.595703125 61.2353515625 474.890625 40.4345703125 445.447265625 40.4345703125C415.857421875 40.4345703125 393.2255859375 61.2353515625 393.2255859375 96.8310546875C393.2255859375 132.20703125 415.857421875 153.0810546875 445.447265625 153.0810546875ZM445.447265625 130.0830078125C429.7734375 130.0830078125 419.7392578125 117.9248046875 419.7392578125 96.8310546875C419.7392578125 75.6640625 429.7734375 63.4326171875 445.447265625 63.4326171875C461.0478515625 63.4326171875 471.08203125 75.6640625 471.08203125 96.8310546875C471.08203125 117.9248046875 461.0478515625 130.0830078125 445.447265625 130.0830078125ZM548.8681640625 153.0810546875C576.9931640625 153.0810546875 593.6923828125 140.1171875 593.6923828125 118.14453125C593.6923828125 101.298828125 583.21875 91.7041015625 559.048828125 86.8701171875L549.4541015625 84.9658203125C537.0029296875 82.40234375 531.802734375 79.1064453125 531.802734375 73.173828125C531.802734375 66.3623046875 538.7607421875 61.6015625 548.7216796875 61.6015625C559.1220703125 61.6015625 566.080078125 67.16796875 566.8125 76.1767578125H591.2021484375C590.54296875 53.837890625 574.5029296875 40.4345703125 548.35546875 40.4345703125C522.720703125 40.4345703125 505.435546875 54.130859375 505.435546875 74.4189453125C505.435546875 90.3125 516.3486328125 100.859375 537.662109375 105.25390625L548.8681640625 107.5244140625C561.978515625 110.234375 567.6181640625 113.8232421875 567.6181640625 120.048828125C567.6181640625 127.2265625 560.220703125 131.9140625 549.087890625 131.9140625C536.490234375 131.9140625 528.7998046875 125.76171875 528.43359375 115.2880859375H503.3115234375C503.3115234375 139.384765625 519.791015625 153.0810546875 548.8681640625 153.0810546875Z" fill="var(--logo-texto, #15161a)"/><rect x="612.6" y="22.4" width="271.3" height="148.6" rx="22" fill="var(--logo-caixa, #2f45ff)"/><path d="M666.4658203125 151.3232421875H700.7431640625L737.291015625 42.1923828125H708.7998046875L694.078125 90.166015625C690.708984375 101.8115234375 687.33984375 114.04296875 683.82421875 127.0068359375C680.162109375 114.04296875 676.646484375 101.8115234375 673.0576171875 90.166015625L657.75 42.1923828125H628.9658203125ZM767.982421875 42.1923828125H741.615234375V151.3232421875H767.982421875ZM779.044921875 151.3232421875H805.412109375V116.0205078125H823.576171875C848.8447265625 116.0205078125 864.8115234375 101.73828125 864.8115234375 79.1064453125C864.8115234375 56.474609375 848.9912109375 42.1923828125 823.72265625 42.1923828125H779.044921875ZM805.412109375 94.12109375V64.0185546875H821.8916015625C832.4384765625 64.0185546875 839.103515625 69.8046875 839.103515625 79.1064453125C839.103515625 88.3349609375 832.4384765625 94.12109375 821.8916015625 94.12109375Z" fill="var(--logo-vip, #ffffff)"/><path d="M911.2861328125 68.3251953125C918.8564453125 68.3251953125 924.9267578125 62.2080078125 924.9267578125 54.6845703125C924.9267578125 47.1611328125 918.8330078125 41.0439453125 911.2861328125 41.0439453125C903.7626953125 41.0439453125 897.6923828125 47.1611328125 897.6923828125 54.6845703125C897.6923828125 62.2080078125 903.7626953125 68.3251953125 911.2861328125 68.3251953125ZM911.2861328125 64.6220703125C905.8251953125 64.6455078125 901.3486328125 60.1689453125 901.3486328125 54.6845703125C901.3486328125 49.2001953125 905.8251953125 44.7470703125 911.2861328125 44.7470703125C916.7939453125 44.7470703125 921.2470703125 49.2001953125 921.2470703125 54.6845703125C921.2470703125 60.1923828125 916.8173828125 64.6455078125 911.2861328125 64.6220703125ZM906.3173828125 60.8251953125H909.7392578125V56.6064453125H911.6611328125L913.5361328125 60.8251953125H917.2861328125L914.9189453125 55.9970703125C916.1376953125 55.3173828125 916.9111328125 54.0986328125 916.9111328125 52.4345703125C916.9111328125 49.8095703125 915.0361328125 48.2392578125 912.4111328125 48.2626953125H906.3173828125ZM909.7392578125 54.1455078125V50.7470703125H911.6376953125C912.6455078125 50.7470703125 913.3720703125 51.2861328125 913.3720703125 52.4345703125C913.3720703125 53.5830078125 912.6455078125 54.1455078125 911.6376953125 54.1455078125Z" fill="var(--logo-texto, #15161a)"/></svg><span>Digitação</span></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#recursos">Recursos</a>
+      <a href="#instalar">Como instalar</a>
+      <a href="#ativar">Ativação</a>
+      <a href="#perguntas">Perguntas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-pri btn-peq" href="#baixar" data-baixar>⬇ Baixar</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="baixar">
+  <div class="cx">
+    <div>
+      <span class="rotulo">Curso de digitação para Windows</span>
+      <h1>Aprenda a digitar <em>sem olhar</em> para o teclado.</h1>
+      <p class="sub">Do primeiro toque ao teste de velocidade: 26 lições com o teclado ABNT2 na tela, guia narrado, boletim de desempenho e o progresso de cada aluno salvo. Teste grátis por 3 dias.</p>
+      <div class="acoes">
+        <a class="btn btn-pri" href="https://github.com/wosvip/wosvip-digitacao-atualizacoes/releases/latest" data-baixar>⬇ Baixar grátis para Windows</a>
+        <a class="btn btn-sec" href="#recursos">Ver como funciona</a>
+      </div>
+      <p class="info-baixar" id="info-baixar">Windows 10 e 11 (64 bits) · teste grátis de 3 dias</p>
+    </div>
+    <div class="janela"><div class="barra"><i></i><i></i><i></i></div><img src="painel.webp" width="1000" height="625" alt="Painel do aluno com lições concluídas, velocidade, precisão e os três níveis do curso"></div>
+  </div>
+</section>
+
+<div class="numeros">
+  <div class="cx">
+    <div class="num"><b>26 lições</b><span>em 3 níveis</span></div>
+    <div class="num"><b>ABNT2</b><span>acentos, Ç e símbolos</span></div>
+    <div class="num"><b>14 tópicos</b><span>no guia narrado</span></div>
+    <div class="num"><b>Offline</b><span>treine sem internet</span></div>
+  </div>
+</div>
+
+<section id="recursos">
+  <div class="cx">
+    <span class="rotulo">Recursos</span>
+    <h2>Tudo o que é preciso para digitar rápido e certo</h2>
+
+    <div class="recurso">
+      <div>
+        <h3>Lições com o teclado na tela</h3>
+        <p class="sub">Cada dedo tem sua cor e a próxima tecla fica em destaque, então o aluno aprende a posição certa desde o começo.</p>
+        <ul>
+          <li><b>Iniciante</b> (12 lições): fileira base e todas as letras, dedo por dedo</li>
+          <li><b>Intermediário</b> (7): palavras, maiúsculas, acentos, pontuação e números</li>
+          <li><b>Avançado</b> (7): textos completos, símbolos e testes de 1 e 3 minutos</li>
+          <li>PPM, toques por minuto, precisão e erros ao vivo, com estrelas e metas</li>
+        </ul>
+      </div>
+      <div class="rec-img janela"><div class="barra"><i></i><i></i><i></i></div><img src="licao.webp" width="1000" height="625" alt="Lição em andamento com o texto, as métricas e o teclado ABNT2 colorido por dedo" loading="lazy"></div>
+    </div>
+
+    <div class="recurso">
+      <div>
+        <h3>Aprender com narração</h3>
+        <p class="sub">Um guia ilustrado mostra a postura, a posição das mãos, cada dedo, os números, as teclas especiais e os atalhos.</p>
+        <ul>
+          <li>Narração com as vozes do Windows em português, sem internet</li>
+          <li>Demonstração animada das mãos sobre o teclado</li>
+          <li>Tema claro, escuro ou automático</li>
+        </ul>
+      </div>
+      <div class="rec-img janela"><div class="barra"><i></i><i></i><i></i></div><img src="aprender.webp" width="1000" height="625" alt="Aba Aprender com o tópico Postura correta e a lista de tópicos do guia" loading="lazy"></div>
+    </div>
+
+    <div class="recurso">
+      <div>
+        <h3>Boletim de desempenho</h3>
+        <p class="sub">Tudo sobre o curso do aluno numa página só, pronta para imprimir ou salvar em PDF.</p>
+        <ul>
+          <li>Nível atual, lições, estrelas, velocidade e precisão médias</li>
+          <li>Tempo de treino e histórico das sessões</li>
+          <li>Ótimo para escolas, cursos e para acompanhar os filhos</li>
+        </ul>
+      </div>
+      <div class="rec-img janela"><div class="barra"><i></i><i></i><i></i></div><img src="desempenho.webp" width="1000" height="625" alt="Boletim de desempenho do aluno com nível, lições concluídas e médias" loading="lazy"></div>
+    </div>
+
+    <div class="recurso">
+      <div>
+        <h3>Uma conta para cada aluno</h3>
+        <p class="sub">Vários alunos no mesmo computador, cada um com foto, senha e o próprio progresso.</p>
+        <ul>
+          <li>Cada um continua de onde parou</li>
+          <li>Trocar de conta em um clique</li>
+          <li>Backup automático no OneDrive</li>
+        </ul>
+      </div>
+      <div class="rec-img janela"><div class="barra"><i></i><i></i><i></i></div><img src="login.webp" width="1000" height="625" alt="Tela de entrada com a marca WOSVIP e o login do aluno" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="fundo" id="instalar">
+  <div class="cx">
+    <span class="rotulo">Como instalar</span>
+    <h2>Pronto para usar em poucos minutos</h2>
+    <div class="passos">
+      <div class="passo"><h3>Baixe o instalador</h3><p>Clique em <b>Baixar grátis</b> e salve o arquivo <b>WOSVIP-Digitacao-…exe</b> (cerca de 116 MB).</p></div>
+      <div class="passo"><h3>Abra o arquivo</h3><p>Dê dois cliques no instalador e siga as telas: <b>Próximo › Instalar › Concluir</b>.</p></div>
+      <div class="passo"><h3>Crie sua conta</h3><p>Escolha um usuário e uma senha. Pode criar uma conta para cada aluno.</p></div>
+      <div class="passo"><h3>Comece a treinar</h3><p>Você tem 3 dias grátis com tudo liberado, contados a partir da primeira vez que abrir.</p></div>
+    </div>
+    <div class="aviso"><b>Apareceu "O Windows protegeu o computador"?</b> É normal em programas novos. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Se o navegador avisar que o arquivo "não é baixado com frequência", clique em <b>⋯ › Manter</b>.</div>
+  </div>
+</section>
+
+<section id="ativar">
+  <div class="cx">
+    <span class="rotulo">Teste e ativação</span>
+    <h2>Gostou? Ative em poucos minutos pelo Pix</h2>
+    <div class="ativ">
+      <div class="linha-tempo">
+        <div class="etapa"><div class="ic">⏳</div><div><h3>Teste grátis por 3 dias</h3><p>Use tudo à vontade. No topo do programa aparece quantos dias faltam e o botão <b>Ativar</b>.</p></div></div>
+        <div class="etapa"><div class="ic">💠</div><div><h3>Pague pelo Pix</h3><p>Na tela de ativação tem o QR Code e o botão <b>Copiar código Pix</b>. Confira o recebedor <b>WELLINGTON OLIVEIRA SILVA</b> e o valor antes de pagar.</p></div></div>
+        <div class="etapa"><div class="ic">💬</div><div><h3>Envie pelo WhatsApp</h3><p>Digite seu nome, e-mail, CPF ou telefone e clique em <b>Enviar pelo WhatsApp</b>. A mensagem já leva o código do seu computador. Mande também o comprovante.</p></div></div>
+        <div class="etapa"><div class="ic">🔑</div><div><h3>Receba e digite a chave</h3><p>Digite o mesmo nome, e-mail, CPF ou telefone e a chave recebida. Pronto: o programa fica licenciado e todo o progresso continua.</p></div></div>
+      </div>
+      <div>
+        <div class="preco">
+          <span class="rotulo">Licença</span>
+          <div class="valor">R$ 35<small>,00</small></div>
+          <p style="color:var(--suave)">pagamento único pelo Pix</p>
+          <ul>
+            <li>Vale para 1 computador</li>
+            <li>Contas para quantos alunos quiser</li>
+            <li>Atualizações incluídas</li>
+            <li>Nova chave grátis se formatar ou trocar de PC</li>
+          </ul>
+          <a class="btn btn-pri" style="width:100%" href="https://github.com/wosvip/wosvip-digitacao-atualizacoes/releases/latest" data-baixar>⬇ Baixar e testar grátis</a>
+        </div>
+        <img class="img-licenca" src="licenca.webp" width="500" height="480" alt="Janela Licença do programa com o selo Verificada, o titular, a data da ativação e o código do PC" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fundo" id="backup">
+  <div class="cx">
+    <span class="rotulo">Seus dados seguros</span>
+    <h2>Backup e atualizações automáticos</h2>
+    <div class="cards2">
+      <div class="card"><div class="ic">☁</div><h3>Backup no OneDrive</h3><p>Se o OneDrive estiver ligado no Windows, o programa guarda os alunos e o progresso lá sempre que alguém treina. Depois de formatar ou trocar de computador, ele encontra o backup sozinho e oferece restaurar. Sem OneDrive, dá para exportar um arquivo de backup e guardar num pen drive.</p></div>
+      <div class="card"><div class="ic">🔄</div><h3>Sempre atualizado</h3><p>Uma vez por semana o programa procura versões novas e pergunta se quer atualizar. Também dá para procurar na hora em <b>⚙ Configurações › Atualizações</b>. Alunos, progresso e ativação continuam salvos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="perguntas">
+  <div class="cx">
+    <span class="rotulo">Perguntas frequentes</span>
+    <h2>Dúvidas comuns</h2>
+    <div class="faq">
+      <details><summary>Reinstalei o programa no mesmo computador. Perco a ativação?</summary><div><p>Não. A ativação continua valendo nesse computador, e os alunos e o progresso também ficam salvos.</p></div></details>
+      <details><summary>Formatei o computador ou comprei um novo. E agora?</summary><div><p>Ao formatar ou trocar de computador, o código do PC muda e a chave antiga deixa de valer. Instale de novo por esta página e fale com a WOSVIP pelo WhatsApp, informando o novo código e o mesmo nome, e-mail, CPF ou telefone usado na compra.</p><p>Depois de conferir o seu pagamento, você recebe uma chave nova, sem pagar de novo.</p></div></details>
+      <details><summary>Perdi o instalador. Onde baixo de novo?</summary><div><p>Aqui mesmo, no botão <b>Baixar</b>. É sempre a versão mais nova, e a mesma serve para todo mundo.</p></div></details>
+      <details><summary>Como recupero os alunos e o progresso?</summary><div><p>Entre no OneDrive do Windows com a mesma conta da Microsoft e espere sincronizar. Ao abrir, o programa encontra o backup e oferece restaurar. Ou use <b>⚙ Configurações › Backup › Restaurar do OneDrive</b>.</p><p>Se você exportou um arquivo de backup, use <b>Importar arquivo de backup</b>.</p></div></details>
+      <details><summary>O backup leva a ativação junto?</summary><div><p>Não. O backup guarda os alunos e o progresso. A ativação fica no próprio computador: no mesmo PC ela continua valendo; num PC novo ou formatado, você recebe uma chave nova.</p></div></details>
+      <details><summary>Várias pessoas podem usar no mesmo computador?</summary><div><p>Sim. Cada aluno cria a própria conta, com foto e senha, e uma única licença vale para todas as contas daquele computador.</p></div></details>
+      <details><summary>Precisa de internet?</summary><div><p>Só para baixar, ativar e receber atualizações. As lições, o guia narrado e o boletim funcionam sem internet.</p></div></details>
+      <details><summary>Funciona no Mac ou no celular?</summary><div><p>Não. O WOSVIP Digitação é feito para Windows 10 e 11, com teclado ABNT2.</p></div></details>
+      <details><summary>Excluí uma conta sem querer. Dá para recuperar?</summary><div><p>Sim. Antes de excluir, o programa salva automaticamente um arquivo de backup daquela conta na pasta de backup. Use <b>⚙ Configurações › Backup › Importar arquivo de backup</b> e escolha o arquivo <b>wosvip-backup-antes-de-excluir-…</b>.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="fundo contato" id="contato">
+  <div class="cx">
+    <span class="rotulo">Contato</span>
+    <h2>Fale com a WOSVIP</h2>
+    <p class="sub">Dúvidas, ativação ou nova chave: chame no WhatsApp ou mande um e-mail.</p>
+    <div class="acoes">
+      <a class="btn btn-zap" href="https://wa.me/5566992377122?text=Ol%C3%A1%2C%20WOSVIP!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20WOSVIP%20Digita%C3%A7%C3%A3o." target="_blank" rel="noopener">💬 WhatsApp (66) 99237-7122</a>
+      <a class="btn btn-sec" href="mailto:wellington_wos@outlook.com">✉ wellington_wos@outlook.com</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="cx">
+    <span>© WOSVIP® · WOSVIP Digitação</span>
+    <span><a href="https://github.com/wosvip/wosvip-digitacao-atualizacoes/releases">Todas as versões</a></span>
+  </div>
+</footer>
+
+<script>
+// Liga os botões direto ao instalador da versão mais nova (se o GitHub responder).
+// Sem resposta, os botões continuam abrindo a página de downloads.
+(function () {
+  var api = 'https://api.github.com/repos/wosvip/wosvip-digitacao-atualizacoes/releases/latest';
+  fetch(api, { headers: { 'Accept': 'application/vnd.github+json' } })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (rel) {
+      if (!rel || !rel.assets) return;
+      var exe = rel.assets.filter(function (a) { return /\.exe$/i.test(a.name); })[0];
+      if (!exe) return;
+      document.querySelectorAll('[data-baixar]').forEach(function (a) { a.href = exe.browser_download_url; });
+      var mb = Math.round(exe.size / 1048576);
+      var v = String(rel.tag_name || '').replace(/^v/i, '');
+      document.getElementById('info-baixar').textContent =
+        'Versão ' + v + ' · ' + mb + ' MB · Windows 10 e 11 (64 bits) · teste grátis de 3 dias';
+    })
+    .catch(function () {});
+})();
+</script>
+</body>
+</html>
