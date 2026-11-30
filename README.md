@@ -14,6 +14,8 @@ Baixe a versão mais recente em **[Releases](https://github.com/wosvip/wosvip-di
 
 Requisitos: Windows 10 ou 11 (64 bits).
 
+**Livre de vírus:** o instalador da versão 1.0.1 foi analisado no VirusTotal por 65 antivírus (entre eles Avast, AVG, Norton, Kaspersky, Microsoft Defender, McAfee, ESET, Bitdefender e Malwarebytes) e nenhum encontrou ameaça. [Ver o relatório](https://www.virustotal.com/gui/file/889e7baa526d2802e28e707de225a14d5517d42db4474633fb4d68f69eb485e1).
+
 Se o Windows mostrar "O Windows protegeu o computador", clique em "Mais informações" e depois em "Executar assim mesmo".
 
 ## Ativação
